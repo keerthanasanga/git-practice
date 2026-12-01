@@ -1,0 +1,7 @@
+Hello! I am Keerthana.
+
+I am a Computer Science Engineering student.
+
+I am learning Java, DSA, Git and GitHub.
+
+My goal is to become a Software Engineer.
